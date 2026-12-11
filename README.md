@@ -9,4 +9,4 @@ Aplicación móvil nativa para Android desarrollada en **Kotlin** que utiliza el
 ## Pasos para ejecutar el proyecto
 1. Clona este repositorio:
    ```bash
-   git clone [https://github.com/tu-usuario/StepCounter.git](https://github.com/tu-usuario/StepCounter.git)
+   git clone [https://github.com/gaona21903/StepCounter.git](https://github.com/gaona21903/StepCounter.git)
